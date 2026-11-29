@@ -1,0 +1,11 @@
+/.DS_Store
+/.venv
+/.vscode
+/CNN_EyeMouth.py
+/CNN_Face.py
+/Input
+/Train
+/__pycache__
+/findEyeMouth.py
+/model_weights_EyeMouth.npz
+/model_weights_Face.npz
