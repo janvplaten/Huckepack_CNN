@@ -45,7 +45,7 @@ if __name__ == "__main__":
              if f.lower().endswith(('.jpeg', '.png', '.jpg'))][:9]
 
     scales = [1.2 ** k for k in range(-9, -3)]   # ca. 0.19 ... 1.7
-    fig, axes = plt.subplots(3, 3, figsize=(12, 8))
+    fig, axes = plt.subplots(2, 2, figsize=(12, 8))
     for ax, f in zip(axes.flat, files):
         img = Image.open(os.path.join(folder, f)).convert("RGB")
         pil = img if isinstance(img, Image.Image) else Image.fromarray(img)
